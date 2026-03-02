@@ -1,0 +1,15 @@
+# CLion
+.idea/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Binários e objetos
+*.o
+*.a
+*.out
+*.exe
