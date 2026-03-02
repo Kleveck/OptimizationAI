@@ -1,4 +1,5 @@
 Project Overview
+
 This project was developed for the Introduction to AI curricular unit.
 Developed in C, it focuses on solving a combinatorial optimization problem, selecting exactly m locations from a set to maximize their average geographical distance.
 
